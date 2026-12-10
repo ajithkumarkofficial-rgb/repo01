@@ -1,2 +1,2 @@
 # repo01
-exp01 new repo
+Base project new project
